@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/IwnuplyNotTyan/airqs/blob/main/.github/screenshot.jpg?raw=true" alt="Screenshot" style="border-radius: 15px;" >
+  <img src="https://github.com/IwnuplyNotTyan/airqs/blob/main/.github/assets/screenshot.jpg?raw=true" alt="Screenshot" style="border-radius: 15px;" >
 </p>
 
 
