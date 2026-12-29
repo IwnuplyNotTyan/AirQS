@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://github.com/IwnuplyNotTyan/airqs/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/IwnuplyNotTyan/airqs/ci.yml" alt="Build Status"/>
   </a>
   <img src="https://img.shields.io/github/license/IwnuplyNotTyan/airqs" alt="License"/>
   <img src="https://img.shields.io/github/stars/IwnuplyNotTyan/airqs" alt="Stars"/>
