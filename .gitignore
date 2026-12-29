@@ -1,0 +1,8 @@
+docs
+.idea
+.direnv
+result
+build/
+.gradle/
+local.properties
+*.apk
